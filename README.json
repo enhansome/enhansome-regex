@@ -318,7 +318,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:20:37.640Z",
+    "last_updated": "2026-11-29T02:13:55.405Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of awesome Regex libraries, tools, frameworks and software",
@@ -330,7 +330,7 @@
       "open_issues": 51,
       "owner": "aloisdg",
       "repo": "awesome-regex",
-      "stars": 1835,
+      "stars": 1836,
       "topics": [
         "awesome",
         "awesome-list"
