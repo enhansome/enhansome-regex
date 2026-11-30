@@ -19,7 +19,7 @@
             "open_issues": 24,
             "owner": "pemistahl",
             "repo": "grex",
-            "stars": 8316,
+            "stars": 8318,
             "topics": [
               "cli",
               "command-line-tool",
@@ -56,7 +56,7 @@
             "open_issues": 15,
             "owner": "devongovett",
             "repo": "regexgen",
-            "stars": 3421,
+            "stars": 3420,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:00.820Z"
@@ -101,7 +101,7 @@
             "language": "C++",
             "license": "BSD-3-Clause",
             "last_commit": "2026-10-02T18:28:05Z",
-            "open_issues": 82,
+            "open_issues": 83,
             "owner": "google",
             "repo": "re2",
             "stars": 9856,
@@ -318,7 +318,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T02:13:55.405Z",
+    "last_updated": "2026-11-30T02:45:25.534Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of awesome Regex libraries, tools, frameworks and software",
@@ -330,7 +330,7 @@
       "open_issues": 51,
       "owner": "aloisdg",
       "repo": "awesome-regex",
-      "stars": 1836,
+      "stars": 1835,
       "topics": [
         "awesome",
         "awesome-list"
