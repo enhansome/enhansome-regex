@@ -101,7 +101,7 @@
             "language": "C++",
             "license": "BSD-3-Clause",
             "last_commit": "2026-10-02T18:28:05Z",
-            "open_issues": 83,
+            "open_issues": 85,
             "owner": "google",
             "repo": "re2",
             "stars": 9857,
@@ -122,10 +122,10 @@
             "language": "C++",
             "license": "NOASSERTION",
             "last_commit": "2026-10-30T05:19:49Z",
-            "open_issues": 202,
+            "open_issues": 204,
             "owner": "intel",
             "repo": "hyperscan",
-            "stars": 5522,
+            "stars": 5524,
             "topics": [
               "regex"
             ]
@@ -318,7 +318,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:58:36.876Z",
+    "last_updated": "2026-12-02T16:50:17.256Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of awesome Regex libraries, tools, frameworks and software",
@@ -327,7 +327,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2024-10-19T23:28:23Z",
-      "open_issues": 51,
+      "open_issues": 52,
       "owner": "aloisdg",
       "repo": "awesome-regex",
       "stars": 1835,
